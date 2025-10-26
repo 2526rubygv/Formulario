@@ -1,0 +1,130 @@
+<!DOCTYPE html>
+<html lang="ca">
+    <head>
+        <meta charset="utf-8">
+        <title>Què en penses?</title>
+        <style>
+            body{
+                font-family: Arial, sans-serif;
+                margin: 0;
+                padding: 2rem;
+                background: linear-gradient(80deg, #000000, #a83279, #ff79c6);
+                background-size: 500% 500%;
+                color: #1f2937;
+            }
+            main{
+                max-width: 480px;
+                margin: 0 auto;
+                background: rgba(255, 255, 255, 0.9);
+                padding: 1.75rem;
+                border-radius: 8px;
+                box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+            }
+            h1{
+                margin-top: 0;
+                text-align: center;
+                border-radius: 6px;
+                color: #a83279;
+            }
+            fieldset{
+                border: 1px solid black;
+                border-radius: 6px;
+                padding : 1.25rem;
+                margin: 0;
+            }
+            legend{
+                font-weight: 600;
+                color: #333;
+                padding: 0 0.5rem;
+            }
+            label{
+                display: block;
+                margin-top: 1rem;
+                margin-bottom: 0.35rem;
+            }
+            input[type="text"],
+            input[type="email"],
+            input[type="number"],
+            input[type="tel"] {
+                width: 100%;
+                padding: 0.3rem;
+                border: 1px solid #ccc;
+                border-radius: 4px;
+                font-size: 1rem;
+                box-sizing: border-box;
+                margin-bottom: 0.6rem;
+            }
+            input[type="checkbox"],
+            input[type="radio"] {
+                width: auto;
+                margin-right: 0.5rem;
+                vertical-align: middle;
+            }
+            strong{
+                display: block;
+                margin-top: 1.2rem;
+                margin-bottom: 0.6rem;
+            }
+            textarea{
+                width: 100%;
+                min-height: 120px;
+                resize: vertical;
+                padding: 0.5rem;
+                border: 1px solid #ccc;
+                border-radius: 4px;
+                font-size: 1rem;
+                box-sizing: border-box;
+            }
+            button{
+                margin-top: 1.5rem;
+                padding: 0.5rem;
+                border: 1px solid black;
+                border-radius: 4px;
+                background: #a83279;
+                color: #ffffff;
+                font-weight: 600;
+                cursor: pointer;
+            }
+        </style>
+    </head>
+    <body>
+        <main>
+            <h1>FORMULARI BÁSIC</h1>
+            <p>
+                Completa el formulari....
+            </p>
+            <form action="que_en_penses_enviat.html" method="get">
+                <fieldset>
+                    <legend>Informació de Contacte</legend>
+                    <label for="nom">Nom complet*</label>
+                    <input id="nom" name="nom" type="text" placeholder="Escriu el teu nom" required>
+                    <label for="correu">Correu electrònic*</label>
+                    <input id="correu" name="correu" type="email" placeholder="nom@exemple.com" required>
+                    <label for="edat">Edat*</label>
+                    <input id="edat" name="edat" type="number" placeholder="Introdueix la teva edat" required>
+                    <label for="color">Color Preferit*</label>
+                    <select id="color" name="color" required>
+                        <option value="" disabled selected>--selecciona--</option>
+                        <option value="rosa">Rosa</option>
+                        <option value="negre">Negre</option>
+                    </select>
+                    <label for="telefon">Escriviu el vostre número de telèfon</label>
+                    <input id="telefon" name="telefon" type="tel" placeholder="123 456 789">
+                    <label for="telefon2">2 Telèfon (opcional)</label>
+                    <input id="telefon2" name="telefon2" type="tel" placeholder="123 456 789">
+                    <p><strong>Selecciona els teus interessos*</strong></p>
+                    <label><input type="checkbox" name="interes" value="musica" checked>Música</label>
+                    <label><input type="checkbox" name="interes" value="tecnologia">Tecnologia</label>
+                    <label><input type="checkbox" name="interes" value="viatges">Viatges</label>
+                    <p><strong>Com valores aquesta pàgina?*</strong></p>
+                    <label><input type="radio" name="valoracio" value="excel-lent" checked>Excel-lent</label>
+                    <label><input type="radio" name="valoracio" value="bé">Bé</label>
+                    <label><input type="radio" name="valoracio" value="millorable">Millorable</label>
+                    <label for="comentari">Comentaris Addicionals:hi ha algun tema que més t'interessi? Explica'ns-ho!</label>
+                    <textarea id="comentari" name="comentari" rows="4" placeholder="Escriu aqui la teva opinió..." required></textarea>
+                </fieldset>
+                <button type="submit">Enviar</button>
+            </form>
+        </main>
+    </body>
+</html>
